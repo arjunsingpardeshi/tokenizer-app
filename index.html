@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Custom Tokenizer Demo</title>
+
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<h1>Custom Tokenizer Demo</h1>
+
+<h3>Training Text</h3>
+<textarea id="trainText" rows="5">Hello world! This is a test. Numbers: 123, 456.</textarea>
+
+<h3>Special Tokens (comma separated)</h3>
+<input id="specialTokens" value="[START],[END],[UNK]" readonly>
+
+<button id="trainBtn">Train Tokenizer</button>
+
+<h3>Text to Encode</h3>
+<input id="encodeInput" value="[START] Hello test [END]">
+<button id="encodeBtn">Encode</button>
+
+<h3>IDs to Decode (comma separated)</h3>
+<input id="decodeInput" value="0,3,6,4">
+<button id="decodeBtn">Decode</button>
+
+<h3>Output</h3>
+<pre id="output"></pre>
+
+<h3>Vocabulary</h3>
+<pre id="vocab"></pre>
+
+<script src="index.js">
+
+</script>
+
+</body>
+</html>
